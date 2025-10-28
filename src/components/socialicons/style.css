@@ -1,55 +1,64 @@
 .stick_follow_icon {
     top: 50%;
-    left: 30px;
-    width: 20px;
-    height: 200px;
+    left: 40px; /* Moved slightly more to the right */
+    width: 60px; /* Increased width */
+    height: 120px;
     position: fixed;
-    margin-top: -100px;
+    margin-top: -60px;
+    z-index: 999;
 }
 
 .stick_follow_icon ul {
     list-style: none;
     padding: 0;
     margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 25px; /* More space between icons */
 }
 
 .stick_follow_icon svg {
-    width: 1.3em;
-    height: 1.3em;
-    fill: var(--text-color)
-}
-
-.stick_follow_icon p {
-    top: 70px;
-    left: -24px;
-    width: 68px;
-    height: 20px;
-    color: var(--text-color);
-    font-size: 12px;
-    font-weight: 600;
-    line-height: 1.2;
-    white-space: nowrap;
-    position: relative;
-    transform: rotate( -90deg);
+    width: 2em; /* Bigger icons - 2x size */
+    height: 2em; /* Bigger icons - 2x size */
+    fill: var(--text-color);
+    transition: all 0.3s ease;
 }
 
 .stick_follow_icon ul li {
     display: block;
-    font-size: 12px;
     text-align: center;
-    margin-bottom: 10px;
-    transition: all .3s;
+    transition: all 0.3s ease;
+}
+
+.stick_follow_icon ul li a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px; /* Bigger padding */
+    border-radius: 50%;
+    transition: all 0.3s ease;
+    background: rgba(255, 255, 255, 0.1);
+    border: 2px solid var(--border-color);
+}
+
+.stick_follow_icon ul li a:hover {
+    background: var(--primary-color);
+    transform: translateY(-5px) scale(1.1);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.stick_follow_icon ul li a:hover svg {
+    fill: var(--text-color-2);
+    transform: scale(1.1);
+}
+
+/* Remove all the "Follow Me" text and bar styles */
+.stick_follow_icon p {
+    display: none; /* Hide the text */
 }
 
 .stick_follow_icon p:after {
-    top: 9px;
-    right: -48px;
-    width: 40px;
-    height: 1px;
-    content: "";
-    display: block;
-    position: absolute;
-    background-color: var(--text-color);
+    display: none; /* Hide the bar */
 }
 
 @media only screen and (max-width: 991px) {
@@ -59,28 +68,35 @@
         position: static;
         margin-top: unset;
         display: flex;
-        flex-direction: row-reverse;
         justify-content: center;
         padding: 40px 0;
         align-items: center;
-    }
-    .stick_follow_icon p {
-        top: unset;
         left: unset;
-        width: unset;
-        height: unset;
-        white-space: nowrap;
-        position: relative;
-        transform: unset;
-        font-size: 17px;
-        margin-right: 65px;
     }
+    
     .stick_follow_icon ul {
-        margin-bottom: 20px;
+        flex-direction: row;
+        gap: 30px; /* Even more space on mobile */
     }
-    .stick_follow_icon ul li {
-        display: inline;
-        margin-bottom: 29px;
-        margin-right: 10px;
+    
+    .stick_follow_icon svg {
+        width: 2.2em; /* Slightly bigger on mobile */
+        height: 2.2em;
+    }
+    
+    .stick_follow_icon ul li a {
+        padding: 15px; /* Bigger touch area */
+    }
+}
+
+/* Even bigger for very small screens */
+@media only screen and (max-width: 480px) {
+    .stick_follow_icon ul {
+        gap: 25px;
+    }
+    
+    .stick_follow_icon svg {
+        width: 2em;
+        height: 2em;
     }
 }

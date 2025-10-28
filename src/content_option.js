@@ -1,156 +1,116 @@
-const logotext = "JOHN";
+const logotext = "LAIBA";
 const meta = {
-    title: "John Doe",
-    description: "I’m John Doe data scientist _ Full stack devloper,currently working in Berlin",
+    title: "Laiba Babar",
+    description: "I’m Laiba babar Software Engineering Student_ currently studying in FAST NUCES",
 };
 
 const introdata = {
-    title: "I’m John Doe",
+    title: "I’m Laiba Babar",
     animated: {
-        first: "I love coding",
-        second: "I code cool websites",
-        third: "I develop mobile apps",
+        first: "I love learning and building projects",
+        second: "I’m exploring web and app development",
+        third: " ",
     },
-    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed at nisl euismod urna bibendum",
-    your_img_url: "https://images.unsplash.com/photo-1514790193030-c89d266d5a9d",
+    description: "I’m a Software Engineering student passionate about coding, design, and problem-solving. I enjoy exploring Android development in Java, learning software design patterns, and working on creative graphic design projects.",
+    your_img_url: require("./assets/images/MyPhoto.jpg"),
 };
 
 const dataabout = {
-    title: "abit about my self",
-    aboutme: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent quis dolor id ligula semper elementum feugiat pretium nulla. Nunc non commodo dolor. Nunc mollis dignissim facilisis. Morbi ut magna ultricies.",
+  title: "a bit about myself",
+  aboutme: `I'm a 5th semester Software Engineering student who loves building things with code. I enjoy working with React to create websites that look good and are easy to use. I also work with Java to build the behind-the-scenes parts that make applications run smoothly.
+
+What I really like is finding smart ways to solve problems. I've learned different programming patterns that help me write better code that's easier to maintain and fix. I pay attention to how people use apps and websites, and I try to make everything simple and clear for them.
+
+Right now, I'm learning how to build bigger systems that can grow without getting messy. I'm also exploring different design techniques to make interfaces that work well on all devices. I believe good software should be like a helpful tool - it should do its job well without confusing people.
+
+When I'm not coding, I'm probably learning about new technologies or working on personal projects. I like taking ideas and turning them into real, working applications that people can actually use..`,
 };
+
 const worktimeline = [{
-        jobtitle: "Designer of week",
-        where: "YAdfi",
-        date: "2020",
+        jobtitle: " ",
+        where: " ",
+        date: " ",
     },
-    {
-        jobtitle: "Designer of week",
-        where: "Jamalya",
-        date: "2019",
-    },
-    {
-        jobtitle: "Designer of week",
-        where: "ALquds",
-        date: "2019",
-    },
+    
 ];
 
 const skills = [{
-        name: "Python",
+        name: "c++",
         value: 90,
     },
     {
-        name: "Djano",
-        value: 85,
-    },
-    {
-        name: "Javascript",
+        name: "Java",
         value: 80,
     },
     {
-        name: "React",
+        name: "Android Studio",
         value: 60,
     },
     {
-        name: "Jquery",
-        value: 85,
+        name: "React",
+        value: 70,
+    },
+    {
+        name: "JavaScript",
+        value: 80,
     },
 ];
 
-const services = [{
-        title: "UI & UX Design",
-        description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed at nisl euismod urna bibendum sollicitudin.",
-    },
-    {
-        title: "Mobile Apps",
-        description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed at nisl euismod urna bibendum sollicitudin.",
-    },
-    {
-        title: "Wordpress Design",
-        description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed at nisl euismod urna bibendum sollicitudin.",
-    },
+const services = [
+  
+  {
+    title: "C++ & Java Projects",
+    description: "I develop academic and university-level projects in C++ and Java, focusing on clean code, logical structure, and real-world problem solving.",
+  },
+  {
+    title: "Shopify Design",
+    description: "I design and customize Shopify stores that look professional, perform smoothly, and reflect each brand’s unique identity.",
+  },
+  {
+    title: "University Projects",
+    description: "I’ve worked on several university-level projects, including a Disease Progression & Patient Monitoring System and a Grocery Management System, applying OOP, design patterns, and software engineering principles.",
+  },
 ];
 
-const dataportfolio = [{
-        img: "https://picsum.photos/400/?grayscale",
-        description: "The wisdom of life consists in the elimination of non-essentials.",
-        link: "#",
-    },
-    {
-        img: "https://picsum.photos/400/800/?grayscale",
-        description: "The wisdom of life consists in the elimination of non-essentials.",
-        link: "#",
-    },
-    {
-        img: "https://picsum.photos/400/?grayscale",
-        description: "The wisdom of life consists in the elimination of non-essentials.",
-        link: "#",
-    },
-    {
-        img: "https://picsum.photos/400/600/?grayscale",
-        description: "The wisdom of life consists in the elimination of non-essentials.",
-        link: "#",
-    },
-    {
-        img: "https://picsum.photos/400/300/?grayscale",
-        description: "The wisdom of life consists in the elimination of non-essentials.",
-        link: "#",
-    },
-    {
-        img: "https://picsum.photos/400/700/?grayscale",
-        description: "The wisdom of life consists in the elimination of non-essentials.",
-        link: "#",
-    },
 
+const dataportfolio = [
     {
-        img: "https://picsum.photos/400/600/?grayscale",
-        description: "The wisdom of life consists in the elimination of non-essentials.",
-        link: "#",
+        img: require("./assets/images/p4.jpg"),
+        title: "BlogGram - Social Blogging Platform",
+        description: "A modern web application built with React that allows users to create, edit, and manage blog posts. Features a beautiful sidebar navigation, real-time updates, and intuitive user interface for seamless content creation and social interaction.",
+        technologies: "React, JavaScript, CSS, HTML, Local Storage"
+    },
+    
+    {
+        img: require("./assets/images/p1.png"),
+        title: "Tic-Tac-Toe Web Game",
+        description: "An interactive Tic-Tac-Toe game built with vanilla JavaScript, featuring responsive design and smooth gameplay. Includes player turn management, win condition detection, and restart functionality with clean, modern UI.",
+        technologies: "JavaScript, HTML5, CSS3, DOM Manipulation"
     },
     {
-        img: "https://picsum.photos/400/300/?grayscale",
-        description: "The wisdom of life consists in the elimination of non-essentials.",
-        link: "#",
-    },
-    {
-        img: "https://picsum.photos/400/?grayscale",
-        description: "The wisdom of life consists in the elimination of non-essentials.",
-        link: "#",
-    },
-    {
-        img: "https://picsum.photos/400/550/?grayscale",
-        description: "The wisdom of life consists in the elimination of non-essentials.",
-        link: "#",
-    },
-    {
-        img: "https://picsum.photos/400/?grayscale",
-        description: "The wisdom of life consists in the elimination of non-essentials.",
-        link: "#",
-    },
-    {
-        img: "https://picsum.photos/400/700/?grayscale",
-        description: "The wisdom of life consists in the elimination of non-essentials.",
-        link: "#",
+        img: require("./assets/images/p3.png"),
+        title: "Connect 4 - Console Game",
+        description: "A classic Connect Four game implemented in C++ with console-based interface. Features intelligent AI opponent, game state management, and smooth gameplay mechanics. Demonstrates strong understanding of algorithms and object-oriented programming.",
+        technologies: "C++, Object-Oriented Programming, Algorithms"
     },
 ];
 
 const contactConfig = {
-    YOUR_EMAIL: "name@domain.com",
-    YOUR_FONE: "(555)123-4567",
-    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi vehicula eu nunc et sollicitudin. Cras pulvinar, nisi at imperdiet pharetra. ",
+    YOUR_EMAIL: "laibababar660@gmail.com",
+    YOUR_FONE: "+923049237379",
+    description: " ",
     // creat an emailjs.com account 
     // check out this tutorial https://www.emailjs.com/docs/examples/reactjs/
-    YOUR_SERVICE_ID: "service_id",
-    YOUR_TEMPLATE_ID: "template_id",
-    YOUR_USER_ID: "user_id",
+    YOUR_SERVICE_ID: "service_23kfe32",
+    YOUR_TEMPLATE_ID: "template_8o1vl4x",
+    YOUR_USER_ID: "DNs02Wt774u0rOZ4_",
 };
 
 const socialprofils = {
-    github: "https://github.com",
-    facebook: "https://facebook.com",
-    linkedin: "https://linkedin.com",
-    twitter: "https://twitter.com",
+    github: "https://github.com/Laibababar066",
+    facebook: " ",
+    linkedin: "https://www.linkedin.com/in/laiba-babar-b01584316?lipi=urn%3Ali%3Apage%3Ad_flagship3_search_srp_content%3BXtCfA7ABSgKt5%2BKWD7mOtQ%3D%3D",
+    twitter: " ",
 };
 export {
     meta,
